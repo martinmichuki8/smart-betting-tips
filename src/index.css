@@ -1,0 +1,17 @@
+:root {
+  color-scheme: light;
+  --bg: #edf1ed; --surface: #fff; --ink: #14211c; --muted: #5b6a63;
+  --line: #d5ddd7; --pitch: #0e4b39; --slip: #ffd23f; --won: #17703f; --lost: #b3322b;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg: #0f1a16; --surface: #182620; --ink: #e8efe9; --muted: #9cada4;
+    --line: #2b3d35; --won: #5fd394; --lost: #ff8a80;
+  }
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: var(--bg); color: var(--ink); font-family: Barlow, system-ui, sans-serif; line-height: 1.45; }
+button { font: inherit; color: inherit; cursor: pointer; }
+:focus-visible { outline: 3px solid #e0a800; outline-offset: 2px; }
+h1, h2 { font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; line-height: 1.1; }
